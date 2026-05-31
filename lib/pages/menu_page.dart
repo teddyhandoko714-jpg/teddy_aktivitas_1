@@ -7,6 +7,13 @@ import 'teknologi_page.dart';
 import 'sains_page.dart';
 import 'sejarah_page.dart';
 
+import 'agama_page.dart';
+import 'biografi_page.dart';
+import 'ekonomi_page.dart';
+import 'kesehatan_page.dart';
+import 'bahasa_page.dart';
+import 'komik_page.dart';
+
 class MenuPage extends StatelessWidget {
   const MenuPage({super.key});
 
@@ -15,7 +22,6 @@ class MenuPage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text("Ruang Baca Digital"),
-
         backgroundColor: Colors.blueGrey,
       ),
 
@@ -25,9 +31,9 @@ class MenuPage extends StatelessWidget {
 
           child: Column(
             children: [
+              // Banner Perpustakaan
               Container(
                 height: 180,
-
                 width: double.infinity,
 
                 decoration: BoxDecoration(
@@ -35,7 +41,6 @@ class MenuPage extends StatelessWidget {
 
                   image: const DecorationImage(
                     image: AssetImage("assets/images/library.jpg"),
-
                     fit: BoxFit.cover,
                   ),
                 ),
@@ -43,6 +48,7 @@ class MenuPage extends StatelessWidget {
 
               const SizedBox(height: 30),
 
+              // Kategori Lama
               KategoriButton(title: "Fiksi & Novel", page: const NovelPage()),
 
               KategoriButton(
@@ -56,6 +62,24 @@ class MenuPage extends StatelessWidget {
               ),
 
               KategoriButton(title: "Sejarah Dunia", page: const SejarahPage()),
+
+              // Kategori Baru
+              KategoriButton(title: "Agama", page: const AgamaPage()),
+
+              KategoriButton(title: "Biografi", page: const BiografiPage()),
+
+              KategoriButton(
+                title: "Ekonomi & Bisnis",
+                page: const EkonomiPage(),
+              ),
+
+              KategoriButton(title: "Kesehatan", page: const KesehatanPage()),
+
+              KategoriButton(title: "Bahasa", page: const BahasaPage()),
+
+              KategoriButton(title: "Komik & Manga", page: const KomikPage()),
+
+              const SizedBox(height: 20),
             ],
           ),
         ),

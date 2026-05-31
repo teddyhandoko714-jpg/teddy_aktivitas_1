@@ -26,7 +26,9 @@ class AllBooksPage extends StatelessWidget {
               : 0.72,
 
           children: const [
-            // Novel
+            // =====================
+            // FIKSI & NOVEL
+            // =====================
             BukuCard(
               judul: "Hujan",
               penulis: "Tere Liye",
@@ -43,7 +45,9 @@ class AllBooksPage extends StatelessWidget {
               gambar: "assets/images/laskar.jpg",
             ),
 
-            // Teknologi
+            // =====================
+            // TEKNOLOGI
+            // =====================
             BukuCard(
               judul: "Flutter Dasar",
               penulis: "Eko Kurniawan",
@@ -60,7 +64,9 @@ class AllBooksPage extends StatelessWidget {
               gambar: "assets/images/ai.jpg",
             ),
 
-            // Sains
+            // =====================
+            // SAINS
+            // =====================
             BukuCard(
               judul: "Fisika Modern",
               penulis: "Albert Einstein",
@@ -77,7 +83,9 @@ class AllBooksPage extends StatelessWidget {
               gambar: "assets/images/kimia.jpg",
             ),
 
-            // Sejarah
+            // =====================
+            // SEJARAH
+            // =====================
             BukuCard(
               judul: "Perang Dunia 2",
               penulis: "Winston Churchill",
@@ -92,6 +100,72 @@ class AllBooksPage extends StatelessWidget {
               halaman: "420 Hal",
               bahasa: "Indonesia",
               gambar: "assets/images/romawi.jpg",
+            ),
+
+            // =====================
+            // AGAMA
+            // =====================
+            BukuCard(
+              judul: "Fiqih Islam",
+              penulis: "Yusuf Qardhawi",
+              halaman: "350 Hal",
+              bahasa: "Indonesia",
+              gambar: "assets/images/agama.jpg",
+            ),
+
+            // =====================
+            // BIOGRAFI
+            // =====================
+            BukuCard(
+              judul: "Steve Jobs",
+              penulis: "Walter Isaacson",
+              halaman: "450 Hal",
+              bahasa: "Indonesia",
+              gambar: "assets/images/biografi.jpg",
+            ),
+
+            // =====================
+            // EKONOMI
+            // =====================
+            BukuCard(
+              judul: "Ekonomi Mikro",
+              penulis: "N. Gregory Mankiw",
+              halaman: "400 Hal",
+              bahasa: "Indonesia",
+              gambar: "assets/images/ekonomi.jpg",
+            ),
+
+            // =====================
+            // KESEHATAN
+            // =====================
+            BukuCard(
+              judul: "Gaya Hidup Sehat",
+              penulis: "Dr. Zaidul Akbar",
+              halaman: "280 Hal",
+              bahasa: "Indonesia",
+              gambar: "assets/images/kesehatan.jpg",
+            ),
+
+            // =====================
+            // BAHASA
+            // =====================
+            BukuCard(
+              judul: "English Grammar",
+              penulis: "Betty Azar",
+              halaman: "300 Hal",
+              bahasa: "Inggris",
+              gambar: "assets/images/bahasa.jpg",
+            ),
+
+            // =====================
+            // KOMIK & MANGA
+            // =====================
+            BukuCard(
+              judul: "Naruto Vol. 1",
+              penulis: "Masashi Kishimoto",
+              halaman: "190 Hal",
+              bahasa: "Indonesia",
+              gambar: "assets/images/komik.jpg",
             ),
           ],
         ),
