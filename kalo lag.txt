@@ -1,0 +1,3 @@
+cd .\aktivitas_1\
+
+cd .\aktivitas_1\
